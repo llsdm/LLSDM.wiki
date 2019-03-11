@@ -1,0 +1,16 @@
+* **MAX_BILLBOARDS** — максимальное количество биллбордов с именем лидера
+* **MAX_BILLBOARDS_LOGO** — максимальное количество биллбордов с логотипом проекта
+* **BILLBOARD_OBJECTS** — количество объектов для плаката с информацией о лидере
+* **BILLBOARD_OBJS_LOGO** — количество объектов для плаката с логотипов проекта
+* **BILLBOARD_SPECIAL_OBJECTS** — количество объектов для фона плаката
+* **BILLBOARD_BLOCK_OBJECTS** — количество объектов для рамки плаката с именем лидера
+* **BILLBOARD_BLOCK_OBJECTS_LOGO** — количество объектов для рамки плаката с логотипом проекта
+* **BILLBOARD_COLOR** — цвет текста
+* **BILLBOARD_BACKGROUND** — цвет фона плаката с именем лидера
+* **BILLBOARD_BACKGROUND_LOGO** — цвет фона плаката с логотипом проекта
+* **BILLBOARD_BACKGROUND_BLOCK** — цвет фона рамки
+* **BILLBOARD_GROUP_1_DIFFERENCE_Y** — смещение плаката по оси Y для плаката **BILLBOARD_GROUP_2** (**0.64** фиксированная высота)
+* **BILLBOARD_BLOCK** — ID объекта рамки
+* **BILLBOARD_GROUP_1** — ID плаката *group = 1*
+* **BILLBOARD_GROUP_2** — ID плаката *group = 2*
+* **BILLBOARD_GROUP_3** — ID плаката *group = 3*
