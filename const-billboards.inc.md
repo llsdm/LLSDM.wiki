@@ -9,7 +9,7 @@
 * **BILLBOARD_BACKGROUND** — цвет фона плаката с именем лидера
 * **BILLBOARD_BACKGROUND_LOGO** — цвет фона плаката с логотипом проекта
 * **BILLBOARD_BACKGROUND_BLOCK** — цвет фона рамки
-* **BILLBOARD_GROUP_1_DIFFERENCE_Y** — смещение плаката по оси Y для плаката **BILLBOARD_GROUP_2** (**0.64** фиксированная высота)
+* **BILLBOARD_GROUP_1_DIFFERENCE_Y** — смещение плаката по оси Y для плаката (**0.64** фиксированная высота)
 * **BILLBOARD_BLOCK** — ID объекта рамки
 * **BILLBOARD_GROUP_1** — ID плаката *group = 1*
 * **BILLBOARD_GROUP_2** — ID плаката *group = 2*
