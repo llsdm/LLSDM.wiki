@@ -1,4 +1,6 @@
 + **player**
+  + **fixes**
+    + fix_loading_anims.inc — подгрузка анимаций
   + [player_backpack.inc](https://github.com/llsdm/LLSDM/wiki/player_backpack.inc) — инвентарь
 - color.inc — цвета
 - functions.inc — мелкие функции
