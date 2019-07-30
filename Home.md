@@ -2,7 +2,7 @@
   + **maps**
     + remove_billboards.inc — удаление билбордов и плакатов
 + **player**
-  + **fixes**
+  + **[fixes](https://github.com/llsdm/LLSDM/tree/master/player/fixes)**
     + [fix_loading_anims.inc](https://github.com/llsdm/LLSDM/blob/master/player/fixes/fix_loading_anims.inc) — подгрузка анимаций
   + [player_backpack.inc](https://github.com/llsdm/LLSDM/wiki/player_backpack.inc) — инвентарь
 - [color.inc](https://github.com/llsdm/LLSDM/blob/master/colors.inc) — цвета
