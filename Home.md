@@ -1,7 +1,7 @@
 + **global**
   + **maps**
     + remove_billboards.inc — удаление билбордов и плакатов
-+ **player**
++ **[player](https://github.com/llsdm/LLSDM/tree/master/player/)**
   + **[fixes](https://github.com/llsdm/LLSDM/tree/master/player/fixes)**
     + [fix_loading_anims.inc](https://github.com/llsdm/LLSDM/blob/master/player/fixes/fix_loading_anims.inc) — подгрузка анимаций
   + [player_backpack.inc](https://github.com/llsdm/LLSDM/wiki/player_backpack.inc) — инвентарь
