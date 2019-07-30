@@ -1,6 +1,6 @@
-+ **global**
-  + **maps**
-    + remove_billboards.inc — удаление билбордов и плакатов
++ **[global](https://github.com/llsdm/LLSDM/tree/master/global)**
+  + **[maps](https://github.com/llsdm/LLSDM/tree/master/global/maps)**
+    + [remove_billboards.inc](https://github.com/llsdm/LLSDM/blob/master/global/maps/remove_billboards.inc) — удаление билбордов и плакатов
 + **[player](https://github.com/llsdm/LLSDM/tree/master/player/)**
   + **[fixes](https://github.com/llsdm/LLSDM/tree/master/player/fixes)**
     + [fix_loading_anims.inc](https://github.com/llsdm/LLSDM/blob/master/player/fixes/fix_loading_anims.inc) — подгрузка анимаций
