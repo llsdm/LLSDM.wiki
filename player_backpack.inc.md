@@ -4,15 +4,15 @@
 
 ---
 
-* **NO_BACKPACK** — Размер карманов
-* **BACKPACK_LVL_SIZE** — Размер одного уровня
-* **BACKPACK_LVL_PRICE** — Цена одного уровня
-* **BACKPACK_KIT_SIZE** — Размер аптечки
-* **BACKPACK_AMMO_SIZE** — Размер патрона
-* **BACKPACK_MIN_INDEX** — Минимальный индекс инвентаря
-* **BACKPACK_DIFFERENCE_IN_INDEX** — Максимальный  индекс инвентаря
-* **BACKPACK_AUTO_RECHARGE** — Автоперезарядка оружия
-* **BACKPACK_AUTO_SAVE** — Автосохранение инвентаря
+* **NO_BACKPACK** — размер карманов
+* **BACKPACK_LVL_SIZE** — размер одного уровня
+* **BACKPACK_LVL_PRICE** — цена одного уровня
+* **BACKPACK_KIT_SIZE** — размер аптечки
+* **BACKPACK_AMMO_SIZE** — размер патрона
+* **BACKPACK_MIN_INDEX** — минимальный индекс инвентаря
+* **BACKPACK_DIFFERENCE_IN_INDEX** — максимальный  индекс инвентаря
+* **BACKPACK_AUTO_RECHARGE** — автоперезарядка оружия
+* **BACKPACK_AUTO_SAVE** — автосохранение инвентаря
 
 ---
 
@@ -20,8 +20,8 @@
 > ```pawn
 > GivePlayerSubject(playerid, index, num);
 > ```
-> * **playerid** — id игрока
-> * **index** — id слота
+> * **playerid** — ID игрока
+> * **index** — ID слота
 > * **num** — количество предметов
 
 
@@ -29,16 +29,16 @@
 > ```pawn
 > GivePlayerSubjectIndex(playerid, index, num);
 > ```
-> * **playerid** — id игрока
-> * **index** — id слота
+> * **playerid** — ID игрока
+> * **index** — ID слота
 > * **num** — количество предметов
 
 > ```Замена оружия в инвентаре или транспорте```
 > ```pawn
 > PickUpPlayerAmmo(playerid, weaponid, ammo, bool:clear_ammo = true);
 > ```
-> * **playerid** — id игрока
-> * **weaponid** — id оружия
+> * **playerid** — ID игрока
+> * **weaponid** — ID оружия
 > * **ammo** — количество патронов
 > * **bool:clear_ammo** — очистка pAmmo
 
@@ -46,32 +46,32 @@
 > ```pawn
 > ReplacePlayerWeapon(playerid, bool:show_backpack = false);
 > ```
-> * **playerid** — id игрока
+> * **playerid** — ID игрока
 > * **bool:show_backpack** — открытие инвентаря
 
 > ```Удаление слота без предметов```
 > ```pawn
 > CheckBackpackIndex(playerid, index = BACKPACK_MIN_INDEX);
 > ```
-> * **playerid** — id игрока
-> * **index** — id слота
+> * **playerid** — ID игрока
+> * **index** — ID слота
 
 > ```Поиск количества предметов в слоте```
 > ```pawn
 > GetPlayerSubject(playerid, index, &index_i = 0);
 > ```
-> * **playerid** — id игрока
-> * **index** — id слота
+> * **playerid** — ID игрока
+> * **index** — ID слота
 > * **&index_i** — получить id слота
 
 > ```Размер инвентаря```
 > ```pawn
 > GetBackpackSize(playerid);
 > ```
-> * **playerid** — id игрока
+> * **playerid** — ID игрока
 
 > ```Открыть инвентарь```
 > ```pawn
 > OpenBackpack(playerid);
 > ```
-> * **playerid** — id игрока
+> * **playerid** — ID игрока
