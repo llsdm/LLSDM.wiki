@@ -5,6 +5,6 @@
   + **fixes**
     + fix_loading_anims.inc — подгрузка анимаций
   + [player_backpack.inc](https://github.com/llsdm/LLSDM/wiki/player_backpack.inc) — инвентарь
-- color.inc — цвета
+- [color.inc](https://github.com/llsdm/LLSDM/blob/master/colors.inc) — цвета
 - functions.inc — мелкие функции
 - [settings.inc](https://github.com/llsdm/LLSDM/wiki/settings.inc) — основные константы
