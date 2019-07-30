@@ -54,15 +54,15 @@
 > CheckBackpackIndex(playerid, index = BACKPACK_MIN_INDEX);
 > ```
 > * **playerid** — id игрока
-> * **index** — ID слота
+> * **index** — id слота
 
 > ```Поиск количества предметов в слоте```
 > ```pawn
 > GetPlayerSubject(playerid, index, &index_i = 0);
 > ```
 > * **playerid** — id игрока
-> * **index** — ID слота
-> * **&index_i** — получить ID слота
+> * **index** — id слота
+> * **&index_i** — получить id слота
 
 > ```Размер инвентаря```
 > ```pawn
