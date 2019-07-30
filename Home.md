@@ -1,3 +1,6 @@
++ **global**
+  + **maps**
+    + remove_billboards.inc — удаление билбордов и плакатов
 + **player**
   + **fixes**
     + fix_loading_anims.inc — подгрузка анимаций
