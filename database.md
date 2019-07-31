@@ -10,3 +10,28 @@
   + ../player/**database**/db_save.inc — сохранение данных
   + ../player/**database**/db_disconnect.inc — изменения на сервере после выхода
   + ../player/**database**/db_remove.inc — очистка переменных игрока
+
+Структура accaunts
+---
+* pID	
+* pName
+* pSkin
+* pLife
+* pPosition
+* pExp
+* pExpLife
+* pMoney
+* pKills
+* pTimeKill
+* pKillsLife
+* pDeaths
+* pWeapons
+* pSecondWeapon
+* pAmmo	
+* pBackpackLvl
+* pBackpackSize
+* pBackpackIndex	
+* pBackpackNumber
+* pEmail
+* pPassword
+* pAdmin
