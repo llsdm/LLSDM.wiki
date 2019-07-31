@@ -49,20 +49,20 @@
 ---
 Алгоритм регистрации
 ---
-+ ../player/**database**/db_connect.inc — подключение к таблице аккаунтов
-+ ../player/**database**/db_dialogs.inc — диалоги регистрации
-+ ../player/**database**/db_skin.inc — выбор скина
-+ ../player/**database**/db_create.inc — создание аккаунта
+1. ../player/**database**/db_connect.inc — подключение к таблице аккаунтов
+2. ../player/**database**/db_dialogs.inc — диалоги регистрации
+3. ../player/**database**/db_skin.inc — выбор скина
+4. ../player/**database**/db_create.inc — создание аккаунта
 
 Алгоритм авторизации
 ---
-+ ../player/**database**/db_connect.inc — подключение к таблице аккаунтов
-+ ../player/**database**/db_ban.inc — проверка на бан аккаунта
-+ ../player/**database**/db_dialogs.inc — диалог авторизации
-+ ../player/**database**/db_upload.inc — загрузка данных
+1. ../player/**database**/db_connect.inc — подключение к таблице аккаунтов
+2. ../player/**database**/db_ban.inc — проверка на бан аккаунта
+3. ../player/**database**/db_dialogs.inc — диалог авторизации
+4. ../player/**database**/db_upload.inc — загрузка данных
 
 Алгоритм сохранения
 ---
-+ ../player/**database**/db_save.inc — сохранение данных
-+ ../player/**database**/db_disconnect.inc — изменения на сервере после выхода
-+ ../player/**database**/db_remove.inc — очистка переменных игрока
+1. ../player/**database**/db_save.inc — сохранение данных
+2. ../player/**database**/db_disconnect.inc — изменения на сервере после выхода
+3. ../player/**database**/db_remove.inc — очистка переменных игрока
