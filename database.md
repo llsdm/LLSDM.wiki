@@ -1,6 +1,6 @@
 Хранение всех данных игрока в базе данных.
 
-+ database.inc — настройка mysql
++ database.inc — настройка подключения к базе данных
   + ../player/**database**/db_connect.inc — подключение к таблице аккаунтов
   + ../player/**database**/db_ban.inc — проверка на бан аккаунта
   + ../player/**database**/db_create.inc — создание аккаунта
