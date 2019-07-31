@@ -13,25 +13,25 @@
 
 Структура accaunts
 ---
-* pID — 
-* pName — 
-* pSkin — 
-* pLife — 
-* pPosition — 
-* pExp — 
-* pExpLife — 
-* pMoney — 
-* pKills — 
-* pTimeKill — 
-* pKillsLife — 
-* pDeaths — 
-* pWeapons — 
-* pSecondWeapon — 
-* pAmmo — 
-* pBackpackLvl — 
-* pBackpackSize — 
-* pBackpackIndex — 
-* pBackpackNumber — 
-* pEmail — 
-* pPassword — 
-* pAdmin — 
+* pID — index в таблице
+* pName — имя игрока
+* pSkin — ID скина
+* pLife — живой ли игрок
+* pPosition — позиция игрока
+* pExp — опыт за все жизни
+* pExpLife — опыт за нынешнюю жизнь
+* pMoney — деньги за нынешнюю жизнь
+* pKills — общее количество убийств
+* pTimeKill — время последнего убийства
+* pKillsLife — количество убийств за нынешнюю жизнь
+* pDeaths — количество смертей
+* pWeapons — оружие
+* pSecondWeapon — сделана ли замена оружия
+* pAmmo — патроны
+* pBackpackLvl — уровень инвентаря
+* pBackpackSize — размер инвентаря
+* pBackpackIndex — индексы предметов в инвентаре
+* pBackpackNumber — количество предметов в слоте
+* pEmail — адрес электронной почты
+* pPassword — пароль
+* pAdmin — уровень администратора
