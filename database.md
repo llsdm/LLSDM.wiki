@@ -13,25 +13,25 @@
 
 Структура accaunts
 ---
-* pID	
-* pName
-* pSkin
-* pLife
-* pPosition
-* pExp
-* pExpLife
-* pMoney
-* pKills
-* pTimeKill
-* pKillsLife
-* pDeaths
-* pWeapons
-* pSecondWeapon
-* pAmmo	
-* pBackpackLvl
-* pBackpackSize
-* pBackpackIndex	
-* pBackpackNumber
-* pEmail
-* pPassword
-* pAdmin
+* pID — 
+* pName — 
+* pSkin — 
+* pLife — 
+* pPosition — 
+* pExp — 
+* pExpLife — 
+* pMoney — 
+* pKills — 
+* pTimeKill — 
+* pKillsLife — 
+* pDeaths — 
+* pWeapons — 
+* pSecondWeapon — 
+* pAmmo — 
+* pBackpackLvl — 
+* pBackpackSize — 
+* pBackpackIndex — 
+* pBackpackNumber — 
+* pEmail — 
+* pPassword — 
+* pAdmin — 
