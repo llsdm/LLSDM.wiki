@@ -58,7 +58,7 @@
 ---
 + ../player/**database**/db_connect.inc — подключение к таблице аккаунтов
 + ../player/**database**/db_ban.inc — проверка на бан аккаунта
-+ ../player/**database**/db_dialogs.inc — диалоги авторизации
++ ../player/**database**/db_dialogs.inc — диалог авторизации
 + ../player/**database**/db_upload.inc — загрузка данных
 
 Алгоритм сохранения
