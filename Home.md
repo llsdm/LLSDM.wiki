@@ -3,10 +3,15 @@
     + [remove_billboards.inc](https://github.com/llsdm/LLSDM/blob/master/global/maps/remove_billboards.inc) — удаление билбордов и плакатов
 + **[player](https://github.com/llsdm/LLSDM/tree/master/player/)**
   + **[database](https://github.com/llsdm/LLSDM/wiki/player_database)**
-    + db_ban
-    + db_ban
-    + db_ban
-    + db_ban
+    + db_ban.inc — проверка на бан аккаунта
+    + db_connect.inc — подключение к таблице аккаунтов
+    + db_create.inc — создание аккаунта
+    + db_dialogs.inc — диалоги авторизации/регистрации
+    + db_disconnect.inc — изменения на сервере после 
+    + db_remove.inc — очистка переменных игрока
+    + db_save.inc — сохранение данных
+    + db_skin.inc — выбор скина
+    + db_upload.inc — загрузка данных
   + **[fixes](https://github.com/llsdm/LLSDM/tree/master/player/fixes)**
     + [fix_loading_anims.inc](https://github.com/llsdm/LLSDM/blob/master/player/fixes/fix_loading_anims.inc) — подгрузка анимаций
   + [player_backpack.inc](https://github.com/llsdm/LLSDM/wiki/player_backpack.inc) — инвентарь
