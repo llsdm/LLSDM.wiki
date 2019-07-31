@@ -1,3 +1,5 @@
+gamemode: **[LLSDM.pwn](https://github.com/llsdm/LLSDM/blob/master/LLSDM.pwn)**
+
 + **[global](https://github.com/llsdm/LLSDM/tree/master/global)**
   + **[maps](https://github.com/llsdm/LLSDM/tree/master/global/maps)**
     + [remove_billboards.inc](https://github.com/llsdm/LLSDM/blob/master/global/maps/remove_billboards.inc) — удаление билбордов и плакатов
