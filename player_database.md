@@ -10,7 +10,7 @@
   + ../player/**database**/db_save.inc — сохранение данных
   + ../player/**database**/db_disconnect.inc — изменения на сервере после выхода
   + ../player/**database**/db_remove.inc — очистка переменных игрока
-
+---
 Структура accaunts
 ---
 * **pID** — индекс в таблице
@@ -46,3 +46,21 @@
 * **DateOfBan** — дата бана
 * **DateOfUnBan** — дата разбана
 * **IP** — IP адрес
+---
+Алгоритм регистрации
+---
++ ../player/**database**/db_connect.inc — подключение к таблице аккаунтов
++ ../player/**database**/db_dialogs.inc — диалоги регистрации
++ ../player/**database**/db_skin.inc — выбор скина
++ ../player/**database**/db_create.inc — создание аккаунта
+Алгоритм авторизации
+---
++ ../player/**database**/db_connect.inc — подключение к таблице аккаунтов
++ ../player/**database**/db_ban.inc — проверка на бан аккаунта
++ ../player/**database**/db_dialogs.inc — диалоги авторизации
++ ../player/**database**/db_upload.inc — загрузка данных
+Алгоритм сохранения
+---
++ ../player/**database**/db_save.inc — сохранение данных
++ ../player/**database**/db_disconnect.inc — изменения на сервере после выхода
++ ../player/**database**/db_remove.inc — очистка переменных игрока
