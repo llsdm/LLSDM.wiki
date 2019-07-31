@@ -58,6 +58,7 @@
 ---
 1. ../player/**database**/db_connect.inc — подключение к таблице аккаунтов
 2. ../player/**database**/db_ban.inc — проверка на бан аккаунта
+   1. ../player/**database**/db_remove.inc — очистка переменных игрока
 3. ../player/**database**/db_dialogs.inc — диалог авторизации
 4. ../player/**database**/db_upload.inc — загрузка данных
 
