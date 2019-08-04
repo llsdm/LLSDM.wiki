@@ -9,7 +9,6 @@ gamemode: **[LLSDM.pwn](https://github.com/llsdm/LLSDM/blob/master/LLSDM.pwn)**
     + db_connect.inc — подключение к таблице аккаунтов
     + db_create.inc — создание аккаунта
     + db_dialogs.inc — диалоги авторизации/регистрации
-    + db_disconnect.inc — изменения на сервере после 
     + db_remove.inc — очистка переменных игрока
     + db_save.inc — сохранение данных
     + db_skin.inc — выбор скина
