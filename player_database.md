@@ -64,5 +64,4 @@
 Алгоритм сохранения
 ---
 1. ../player/**database**/db_save.inc — сохранение данных
-2. Сохранение всех данных в LLSDM.pwn
 3. ../player/**database**/db_remove.inc — очистка переменных игрока
