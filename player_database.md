@@ -8,7 +8,6 @@
   + ../player/**database**/db_dialogs.inc — диалоги авторизации/регистрации
   + ../player/**database**/db_upload.inc — загрузка данных
   + ../player/**database**/db_save.inc — сохранение данных
-  + ../player/**database**/db_disconnect.inc — изменения на сервере после выхода
   + ../player/**database**/db_remove.inc — очистка переменных игрока
 ---
 Структура accaunts
@@ -65,5 +64,5 @@
 Алгоритм сохранения
 ---
 1. ../player/**database**/db_save.inc — сохранение данных
-2. ../player/**database**/db_disconnect.inc — изменения на сервере после выхода
+2. Сохранение всех данных в LLSDM.pwn
 3. ../player/**database**/db_remove.inc — очистка переменных игрока
