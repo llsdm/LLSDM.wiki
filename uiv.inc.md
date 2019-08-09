@@ -26,3 +26,17 @@ ID транспорта
 * **POLICE_SF** — патрульная машина SF
 * **POLICE_LV** — патрульная машина LV
 * **POLICE_JEEP** — полицейский джип
+
+Функции
+---
+> ```Создать спецтранспорт```
+> ```pawn
+> CreateUIVehicle(modelid, Float:x, Float:y, Float:z, Float:a, color1 = -1, color2 = -1);
+> ```
+> * **modelid** — ID модели
+> * **Float:x** — позиция x
+> * **Float:y** — позиция y
+> * **Float:z** — позиция z
+> * **Float:a** — угол
+> * **color1** — первый цвет
+> * **color2** — второй цвет
