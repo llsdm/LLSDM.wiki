@@ -10,6 +10,7 @@ gamemode: **[LLSDM.pwn](https://github.com/llsdm/LLSDM/blob/master/LLSDM.pwn)**
 + **[global](https://github.com/llsdm/LLSDM/tree/master/global)**
   + **[maps](https://github.com/llsdm/LLSDM/tree/master/global/maps)**
     + [remove_billboards.inc](https://github.com/llsdm/LLSDM/blob/master/global/maps/remove_billboards.inc) — удаление билбордов и плакатов
+  + [billboards.inc](https://github.com/llsdm/LLSDM/blob/master/global/billboards.inc) — система билбордов **[[?]](https://github.com/llsdm/LLSDM/wiki/billboards.inc)**
 + **[player](https://github.com/llsdm/LLSDM/tree/master/player/)**
   + **[database](https://github.com/llsdm/LLSDM/tree/master/player/database)** **[[?]](https://github.com/llsdm/LLSDM/wiki/player_database)**
     + [db_ban.inc](https://github.com/llsdm/LLSDM/tree/master/player/fixes/database/db_ban.inc) — проверка на бан аккаунта
