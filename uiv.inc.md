@@ -1,7 +1,7 @@
 Система спецтранспорта
 
 + ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv.inc](/llsdm/LLSDM/blob/master/uiv.inc) — система транспорта
-+ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_ambulance.inc](/llsdm/LLSDM/blob/master/uiv_ambulance.inc) — кареты скорой помощи и аптечки
++ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_ambulance.inc](/llsdm/LLSDM/blob/master/uiv_ambulance.inc) — кареты скорой помощи и аптечки **[[?]](/llsdm/LLSDM/wiki/uiv_ambulance.inc)**
 + ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_collector.inc](/llsdm/LLSDM/blob/master/uiv_collector.inc) — инкассаторские фургоны и сумки с деньгами
 + ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_police.inc](/llsdm/LLSDM/blob/master/uiv_police.inc) — полицейские машины и оружие
 + ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_truck.inc](/llsdm/LLSDM/blob/master/uiv_truck.inc) — грузовики и патроны
