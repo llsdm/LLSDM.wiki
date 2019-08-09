@@ -31,7 +31,7 @@ gamemode: **[LLSDM.pwn](/llsdm/LLSDM/blob/master/LLSDM.pwn)**
   + [uiv_police.inc](/llsdm/LLSDM/blob/master/uiv_police.inc) — полицейские машины и оружие
   + [uiv_truck.inc](/llsdm/LLSDM/blob/master/uiv_truck.inc) — грузовики и патроны
   + [uiv_upload.inc](/llsdm/LLSDM/blob/master/uiv_upload.inc) — загрузка транспорта
-  + [uiv_editor.inc](/llsdm/LLSDM/blob/master/uiv_editor.inc) — редактор транспорта
+  + [uiv_editor.inc](/llsdm/LLSDM/blob/master/uiv_editor.inc) — редактор транспорта **[[?]](/llsdm/LLSDM/wiki/uiv_editor.inc)**
 - [color.inc](/llsdm/LLSDM/blob/master/colors.inc) — цвета
 - [database.inc](/llsdm/LLSDM/blob/master/database.inc) — подключение к базе данных
 - [functions.inc](/llsdm/LLSDM/blob/master/functions.inc) — глобальные функции **[[?]](/llsdm/LLSDM/wiki/functions.inc)**
