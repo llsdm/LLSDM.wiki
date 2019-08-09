@@ -24,5 +24,6 @@ gamemode: **[LLSDM.pwn](https://github.com/llsdm/LLSDM/blob/master/LLSDM.pwn)**
     + [fix_loading_anims.inc](https://github.com/llsdm/LLSDM/blob/master/player/fixes/fix_loading_anims.inc) — подгрузка анимаций
   + player_backpack.inc — инвентарь **[[?]](https://github.com/llsdm/LLSDM/wiki/player_backpack.inc)**
 - [color.inc](https://github.com/llsdm/LLSDM/blob/master/colors.inc) — цвета
+- [database.inc](https://github.com/llsdm/LLSDM/blob/master/database.inc) — подключение к базе данных
 - [functions.inc](https://github.com/llsdm/LLSDM/blob/master/functions.inc) — глобальные функции **[[?]](https://github.com/llsdm/LLSDM/wiki/functions.inc)**
 - [settings.inc](https://github.com/llsdm/LLSDM/blob/master/settings.inc) — основные константы **[[?]](https://github.com/llsdm/LLSDM/wiki/settings.inc)**
