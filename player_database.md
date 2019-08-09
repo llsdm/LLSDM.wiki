@@ -1,14 +1,15 @@
 Хранение всех данных игрока в базе данных.
 
-+ database.inc — настройка подключения к базе данных
-  + ../player/**database**/db_connect.inc — подключение к таблице аккаунтов
-  + ../player/**database**/db_ban.inc — проверка на бан аккаунта
-  + ../player/**database**/db_create.inc — создание аккаунта
-  + ../player/**database**/db_skin.inc — выбор скина
-  + ../player/**database**/db_dialogs.inc — диалоги авторизации/регистрации
-  + ../player/**database**/db_upload.inc — загрузка данных
-  + ../player/**database**/db_save.inc — сохранение данных
-  + ../player/**database**/db_remove.inc — очистка переменных игрока
++ [database.inc](/llsdm/LLSDM/blob/master/database.inc) — настройка подключения к базе данных
+  + ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/[player](/llsdm/LLSDM/tree/master/player/)/database)**/[db_connect.inc](/llsdm/LLSDM/tree/master/[player](/llsdm/LLSDM/tree/master/player/)/fixes/database/db_connect.inc) — подключение к таблице аккаунтов
+  + ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/[player](/llsdm/LLSDM/tree/master/player/)/database)**/[db_ban.inc](/llsdm/LLSDM/tree/master/[player](/llsdm/LLSDM/tree/master/player/)/fixes/database/db_ban.inc) — проверка на бан аккаунта
+  + ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/[player](/llsdm/LLSDM/tree/master/player/)/database)**/[db_create.inc](/llsdm/LLSDM/tree/master/[player](/llsdm/LLSDM/tree/master/player/)/fixes/database/db_create.inc) — создание аккаунта
+  + ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/[player](/llsdm/LLSDM/tree/master/player/)/database)**/[db_skin.inc](/llsdm/LLSDM/tree/master/[player](/llsdm/LLSDM/tree/master/player/)/fixes/database/db_skin.inc) — выбор скина
+  + ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/[player](/llsdm/LLSDM/tree/master/player/)/database)**/[db_dialogs.inc](/llsdm/LLSDM/tree/master/[player](/llsdm/LLSDM/tree/master/player/)/fixes/database/db_dialogs.inc) — диалоги авторизации/регистрации
+  + ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/[player](/llsdm/LLSDM/tree/master/player/)/database)**/[db_upload.inc](/llsdm/LLSDM/tree/master/[player](/llsdm/LLSDM/tree/master/player/)/fixes/database/db_upload.inc) — загрузка данных
+  + ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/[player](/llsdm/LLSDM/tree/master/player/)/database)**/[db_save.inc](/llsdm/LLSDM/tree/master/[player](/llsdm/LLSDM/tree/master/player/)/fixes/database/db_save.inc) — сохранение данных — сохранение данных
+  + ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/[player](/llsdm/LLSDM/tree/master/player/)/database)**/[db_remove.inc](/llsdm/LLSDM/tree/master/[player](/llsdm/LLSDM/tree/master/player/)/fixes/database/db_remove.inc) — очистка переменных игрока
+
 ---
 Структура accaunts
 ---
