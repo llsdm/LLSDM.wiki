@@ -30,4 +30,4 @@
 * **AMMU_SLOT_WEAPON_1** — ID дополнительного оружия
 * **AMMU_SLOT_WEAPON_2** — ID основного оружия
 * **AMMU_SLOT_WEAPON_3** — ID запасного основного оружия
-* **AMMU_SLOT_PROTOCOL** — ID протокола
+_* **AMMU_SLOT_PROTOCOL** — ID протокола_
