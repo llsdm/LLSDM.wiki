@@ -13,14 +13,14 @@ gamemode: **[LLSDM.pwn](/llsdm/LLSDM/blob/master/LLSDM.pwn)**
   + [billboards.inc](/llsdm/LLSDM/blob/master/global/billboards.inc) — система билбордов **[[?]](/llsdm/LLSDM/wiki/billboards.inc)**
 + **[player](/llsdm/LLSDM/tree/master/player/)**
   + **[database](/llsdm/LLSDM/tree/master/player/database)** **[[?]](/llsdm/LLSDM/wiki/player_database)**
-    + [db_ban.inc](/llsdm/LLSDM/tree/master/player/fixes/database/db_ban.inc) — проверка на бан аккаунта
-    + [db_connect.inc](/llsdm/LLSDM/tree/master/player/fixes/database/db_connect.inc) — подключение к таблице аккаунтов
-    + [db_create.inc](/llsdm/LLSDM/tree/master/player/fixes/database/db_create.inc) — создание аккаунта
-    + [db_dialogs.inc](/llsdm/LLSDM/tree/master/player/fixes/database/db_dialogs.inc) — диалоги авторизации/регистрации
-    + [db_remove.inc](/llsdm/LLSDM/tree/master/player/fixes/database/db_remove.inc) — очистка переменных игрока
-    + [db_save.inc](/llsdm/LLSDM/tree/master/player/fixes/database/db_save.inc) — сохранение данных
-    + [db_skin.inc](/llsdm/LLSDM/tree/master/player/fixes/database/db_skin.inc) — выбор скина
-    + [db_upload.inc](/llsdm/LLSDM/tree/master/player/fixes/database/db_upload.inc) — загрузка данных
+    + [db_ban.inc](/llsdm/LLSDM/tree/master/player/database/db_ban.inc) — проверка на бан аккаунта
+    + [db_connect.inc](/llsdm/LLSDM/tree/master/player/database/db_connect.inc) — подключение к таблице аккаунтов
+    + [db_create.inc](/llsdm/LLSDM/tree/master/player/database/db_create.inc) — создание аккаунта
+    + [db_dialogs.inc](/llsdm/LLSDM/tree/master/player/database/db_dialogs.inc) — диалоги авторизации/регистрации
+    + [db_remove.inc](/llsdm/LLSDM/tree/master/player/database/db_remove.inc) — очистка переменных игрока
+    + [db_save.inc](/llsdm/LLSDM/tree/master/player/database/db_save.inc) — сохранение данных
+    + [db_skin.inc](/llsdm/LLSDM/tree/master/player/database/db_skin.inc) — выбор скина
+    + [db_upload.inc](/llsdm/LLSDM/tree/master/player/database/db_upload.inc) — загрузка данных
   + **[fixes](/llsdm/LLSDM/tree/master/player/fixes)**
     + [fix_loading_anims.inc](/llsdm/LLSDM/blob/master/player/fixes/fix_loading_anims.inc) — подгрузка анимаций
   + player_backpack.inc — инвентарь **[[?]](/llsdm/LLSDM/wiki/player_backpack.inc)**
