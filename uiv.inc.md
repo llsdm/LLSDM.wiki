@@ -78,3 +78,15 @@ ID моделей транспорта
 > * **Float:a** — угол
 > * **color1** — первый цвет
 > * **color2** — второй цвет
+
+> ```Установить лут в транспорт```
+> ```pawn
+> SetVehicleDrop(vehicleid, bool:update = false);
+> ```
+> * **vehicleid** — ID транспорта
+> * **bool:update = false** — блокирует обновление инкассаторской машины
+
+> ```Закрыть все диалоги и отключить лут транспорта```
+> ```pawn
+> ResettingVehicleDropForPlayer();
+> ```
