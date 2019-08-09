@@ -49,20 +49,20 @@
 ---
 Алгоритм регистрации
 ---
-1. ../player/**database**/db_connect.inc — подключение к таблице аккаунтов
-2. ../player/**database**/db_dialogs.inc — диалоги регистрации
-3. ../player/**database**/db_skin.inc — выбор скина
-4. ../player/**database**/db_create.inc — создание аккаунта
+1. ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/player/database)**/[db_connect.inc](/llsdm/LLSDM/tree/master/player/database/db_connect.inc) — подключение к таблице аккаунтов
+2. ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/player/database)**/[db_dialogs.inc](/llsdm/LLSDM/tree/master/player/database/db_dialogs.inc) — диалоги авторизации/регистрации
+3. ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/player/database)**/[db_skin.inc](/llsdm/LLSDM/tree/master/player/database/db_skin.inc) — выбор скина
+4. ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/player/database)**/[db_create.inc](/llsdm/LLSDM/tree/master/player/database/db_create.inc) — создание аккаунта
 
 Алгоритм авторизации
 ---
-1. ../player/**database**/db_connect.inc — подключение к таблице аккаунтов
-2. ../player/**database**/db_ban.inc — проверка на бан аккаунта
-   1. ../player/**database**/db_remove.inc — очистка переменных игрока
-3. ../player/**database**/db_dialogs.inc — диалог авторизации
-4. ../player/**database**/db_upload.inc — загрузка данных
+1. ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/player/database)**/[db_connect.inc](/llsdm/LLSDM/tree/master/player/database/db_connect.inc) — подключение к таблице аккаунтов
+2. ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/player/database)**/[db_ban.inc](/llsdm/LLSDM/tree/master/player/database/db_ban.inc) — проверка на бан аккаунта
+  1. ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/player/database)**/[db_remove.inc](/llsdm/LLSDM/tree/master/player/database/db_remove.inc) — очистка переменных игрока
+3. ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/player/database)**/[db_dialogs.inc](/llsdm/LLSDM/tree/master/player/database/db_dialogs.inc) — диалоги авторизации/регистрации
+4. ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/player/database)**/[db_upload.inc](/llsdm/LLSDM/tree/master/player/database/db_upload.inc) — загрузка данных
 
 Алгоритм сохранения
 ---
-1. ../player/**database**/db_save.inc — сохранение данных
-3. ../player/**database**/db_remove.inc — очистка переменных игрока
+1. ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/player/database)**/[db_save.inc](/llsdm/LLSDM/tree/master/player/database/db_save.inc) — сохранение данных — сохранение данных
+2. ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/player/database)**/[db_remove.inc](/llsdm/LLSDM/tree/master/player/database/db_remove.inc) — очистка переменных игрока
