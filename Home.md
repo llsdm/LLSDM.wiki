@@ -2,9 +2,6 @@ gamemode: **[LLSDM.pwn](https://github.com/llsdm/LLSDM/blob/master/LLSDM.pwn)**
 
 + **[admin](https://github.com/llsdm/LLSDM/tree/master/admin)**
   + **[CMD](https://github.com/llsdm/LLSDM/tree/master/admin/CMD)**
-
-
-
     + [cmd_disconnect.inc](https://github.com/llsdm/LLSDM/blob/master/admin/CMD/cmd_disconnect.inc) — бан и кик игрока
     + [cmd_go.inc](https://github.com/llsdm/LLSDM/blob/master/admin/CMD/cmd_go.inc) — телепорт к игроку или игрока к себе
     + [cmd_restart.inc](https://github.com/llsdm/LLSDM/blob/master/admin/CMD/cmd_restart.inc) — рестарт сервера (используется gmx)
