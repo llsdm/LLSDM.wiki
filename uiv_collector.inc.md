@@ -3,7 +3,7 @@
 Константы
 ---
 * **UIV_C_TIME_TO_HACH** — отсчет до открытия дверей
-* **UIV_C_TIME_TO_RESPAWN_BAG** — время, через которое произойдет респавн сумки в фургон
+* **UIV_C_TIME_TO_RESPAWN_BAG** — время, через которое произойдет респавн сумки
 * **UIV_C_TIME_TO_TIMER** — с каким тиком будут начисляться деньги и опыт
 * **UIV_C_AUTO_SAVE** — автосохранение
 
@@ -11,3 +11,37 @@
 ---
 * **collector_vehicleid[MAX_PLAYERS]** — ID инкассаторского фургона
 * **collector_timer_money[MAX_PLAYERS]** — таймер игрока
+
+Функции
+---
+> ```Изменить цвет игрока```
+> ```pawn
+> YellowPlayerIcon(%0);
+> ```
+> * **%0** — ID игрока
+
+> ```Открыть фургон```
+> ```pawn
+> OpenCollectorVehicle(playerid, vehicleid);
+> ```
+> * **playerid** — ID игрока
+> * **vehicleid** — ID транспорта
+
+> ```Взять сумку с деньгами```
+> ```pawn
+> TakePlayerBagWithMoney(playerid, vehicleid);
+> ```
+> * **playerid** — ID игрока
+> * **vehicleid** — ID транспорта
+
+> ```Забрать сумку с деньгами```
+> ```pawn
+> DeathPlayerWithBagMoney(playerid);
+> ```
+> * **playerid** — ID игрока
+
+> ```Прикрепить сумку с деньгами к игроку```
+> ```pawn
+> AttachBagToPlayer(playerid);
+> ```
+> * **playerid** — ID игрока
