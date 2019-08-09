@@ -90,3 +90,32 @@ ID моделей транспорта
 > ```pawn
 > ResettingVehicleDropForPlayer();
 > ```
+
+> ```Анимация объектов [F]```
+> ```pawn
+> ShowUIVehicle();
+> ```
+
+> ```Скрыть объекты [F]```
+> ```pawn
+> HideUIVehicle(vehicleid);
+> ```
+> * **vehicleid** — ID транспорта
+
+> ```Открыть/закрыть задние двери или багажник транспорта```
+> ```pawn
+> TrunkOrRearDoorsOfVehicle(playerid, vehicleid = 0);
+> ```
+> * **playerid** — ID игрока
+> * **vehicleid** — ID транспорта
+
+> ```Найти транспорт перед игроком```
+> ```pawn
+> GetVehTrunk(vehicleid, &Float:x, &Float:y, &Float:z, Float:distance, &Float:angle);
+> ```
+> * **vehicleid** — ID транспорта
+> * **&Float:x** — позиция x
+> * **&Float:y** — позиция y
+> * **&Float:z** — позиция z
+> * **Float:angle** — дистанция
+> * **&Float:angle** — угол
