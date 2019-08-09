@@ -1,7 +1,8 @@
 gamemode: **[LLSDM.pwn](https://github.com/llsdm/LLSDM/blob/master/LLSDM.pwn)**
 
 + **[admin](https://github.com/llsdm/LLSDM/tree/master/admin)**
-   + [click_map.inc](https://github.com/llsdm/LLSDM/blob/master/admin/click_map.inc) — телепорт по метке на карте
+  + **[CMD](https://github.com/llsdm/LLSDM/tree/master/admin/CMD)**
+  + [click_map.inc](https://github.com/llsdm/LLSDM/blob/master/admin/click_map.inc) — телепорт по метке на карте
 + **[global](https://github.com/llsdm/LLSDM/tree/master/global)**
   + **[maps](https://github.com/llsdm/LLSDM/tree/master/global/maps)**
     + [remove_billboards.inc](https://github.com/llsdm/LLSDM/blob/master/global/maps/remove_billboards.inc) — удаление билбордов и плакатов
