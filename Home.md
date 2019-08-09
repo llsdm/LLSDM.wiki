@@ -25,7 +25,7 @@ gamemode: **[LLSDM.pwn](/llsdm/LLSDM/blob/master/LLSDM.pwn)**
     + [fix_loading_anims.inc](/llsdm/LLSDM/blob/master/player/fixes/fix_loading_anims.inc) — подгрузка анимаций
   + player_backpack.inc — инвентарь **[[?]](/llsdm/LLSDM/wiki/player_backpack.inc)**
 + **[uiv](/llsdm/LLSDM/tree/master/uiv)**
-  + [uiv.inc](/llsdm/LLSDM/blob/master/uiv.inc) — система транспорта **[[?]](/llsdm/LLSDM/wiki/settings.inc)**
+  + [uiv.inc](/llsdm/LLSDM/blob/master/uiv.inc) — система транспорта **[[?]](/llsdm/LLSDM/wiki/uiv.inc)**
   + [uiv_ambulance.inc](/llsdm/LLSDM/blob/master/uiv_ambulance.inc) — кареты скорой помощи и аптечки
   + [uiv_collector.inc](/llsdm/LLSDM/blob/master/uiv_collector.inc) — инкассаторские фургоны и сумки с деньгами
   + [uiv_police.inc](/llsdm/LLSDM/blob/master/uiv_police.inc) — полицейские машины и оружие
@@ -35,4 +35,4 @@ gamemode: **[LLSDM.pwn](/llsdm/LLSDM/blob/master/LLSDM.pwn)**
 - [color.inc](/llsdm/LLSDM/blob/master/colors.inc) — цвета
 - [database.inc](/llsdm/LLSDM/blob/master/database.inc) — подключение к базе данных
 - [functions.inc](/llsdm/LLSDM/blob/master/functions.inc) — глобальные функции **[[?]](/llsdm/LLSDM/wiki/functions.inc)**
-- [settings.inc](/llsdm/LLSDM/blob/master/settings.inc) — основные константы **[[?]](/llsdm/LLSDM/wiki/uiv.inc)**
+- [settings.inc](/llsdm/LLSDM/blob/master/settings.inc) — основные константы **[[?]](/llsdm/LLSDM/wiki/settings.inc)**
