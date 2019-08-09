@@ -1,4 +1,4 @@
-Хранение всех данных игрока в базе данных.
+Хранение всех данных игрока в базе данных
 
 + [database.inc](/llsdm/LLSDM/blob/master/database.inc) — настройка подключения к базе данных
   + ../[player](/llsdm/LLSDM/tree/master/player/)/**[database](/llsdm/LLSDM/tree/master/player/database)**/[db_connect.inc](/llsdm/LLSDM/tree/master/player/database/db_connect.inc) — подключение к таблице аккаунтов
