@@ -6,7 +6,7 @@
 + ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_police.inc](/llsdm/LLSDM/blob/master/uiv_police.inc) — полицейские машины и оружие
 + ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_truck.inc](/llsdm/LLSDM/blob/master/uiv_truck.inc) — грузовики и патроны
 + ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_upload.inc](/llsdm/LLSDM/blob/master/uiv_upload.inc) — загрузка транспорта
-+ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_editor.inc](/llsdm/LLSDM/blob/master/uiv_editor.inc) — редактор транспорта
++ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_editor.inc](/llsdm/LLSDM/blob/master/uiv_editor.inc) — редактор транспорта **[[?]](/llsdm/LLSDM/wiki/uiv_editor.inc)**
 
 
 Константы
