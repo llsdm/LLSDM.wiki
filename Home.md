@@ -25,4 +25,4 @@ gamemode: **[LLSDM.pwn](https://github.com/llsdm/LLSDM/blob/master/LLSDM.pwn)**
   + player_backpack.inc — инвентарь **[[?]](https://github.com/llsdm/LLSDM/wiki/player_backpack.inc)**
 - [color.inc](https://github.com/llsdm/LLSDM/blob/master/colors.inc) — цвета
 - functions.inc — глобальные функции **[[?]](https://github.com/llsdm/LLSDM/wiki/functions.inc)**
-- settings.inc — основные константы **[[?]](https://github.com/llsdm/LLSDM/wiki/settings.inc)**
+- [settings.inc](https://github.com/llsdm/LLSDM/blob/master/settings.inc) — основные константы **[[?]](https://github.com/llsdm/LLSDM/wiki/settings.inc)**
