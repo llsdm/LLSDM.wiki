@@ -1,13 +1,12 @@
 Система спецтранспорта.
 
-+ ../**uiv**/db_connect.inc — подключение к таблице аккаунтов
-+ ../**uiv**/db_ban.inc — проверка на бан аккаунта
-+ ../**uiv**/db_create.inc — создание аккаунта
-+ ../**uiv**/db_skin.inc — выбор скина
-+ ../**uiv**/db_dialogs.inc — диалоги авторизации/регистрации
-+ ../**uiv**/db_upload.inc — загрузка данных
-+ ../**uiv**/db_save.inc — сохранение данных
-+ ../**uiv**/db_remove.inc — очистка переменных игрока
++ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv.inc](/llsdm/LLSDM/blob/master/uiv.inc) — система транспорта
++ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_ambulance.inc](/llsdm/LLSDM/blob/master/uiv_ambulance.inc) — кареты скорой помощи и аптечки
++ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_collector.inc](/llsdm/LLSDM/blob/master/uiv_collector.inc) — инкассаторские фургоны и сумки с деньгами
++ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_police.inc](/llsdm/LLSDM/blob/master/uiv_police.inc) — полицейские машины и оружие
++ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_truck.inc](/llsdm/LLSDM/blob/master/uiv_truck.inc) — грузовики и патроны
++ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_upload.inc](/llsdm/LLSDM/blob/master/uiv_upload.inc) — загрузка транспорта
++ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_editor.inc](/llsdm/LLSDM/blob/master/uiv_editor.inc) — редактор транспорта
 
 
 Константы
