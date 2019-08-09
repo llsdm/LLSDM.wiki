@@ -1,4 +1,4 @@
-Система спецтранспорта.
+Система спецтранспорта
 
 + ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv.inc](/llsdm/LLSDM/blob/master/uiv.inc) — система транспорта
 + ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_ambulance.inc](/llsdm/LLSDM/blob/master/uiv_ambulance.inc) — кареты скорой помощи и аптечки
