@@ -1,5 +1,7 @@
 Кареты скорой помощи
 
+[uiv.inc](/llsdm/LLSDM/blob/master/uiv.inc) — система транспорта **[[?]](/llsdm/LLSDM/wiki/uiv.inc)**
+
 Константы unem
 ---
 * **AMBULANCE_DIALOG_D1** — диалог с количеством аптечек
