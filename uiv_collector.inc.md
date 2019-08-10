@@ -1,5 +1,7 @@
 Инкассаторские фургоны
 
+[uiv.inc](/llsdm/LLSDM/blob/master/uiv.inc) — система транспорта **[[?]](/llsdm/LLSDM/wiki/uiv.inc)**
+
 Константы
 ---
 * **UIV_C_TIME_TO_HACH** — отсчет до открытия дверей
