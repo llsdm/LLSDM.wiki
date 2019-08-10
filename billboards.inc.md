@@ -1,3 +1,5 @@
+Билборды
+
 Константы
 ---
 * **MAX_BILLBOARDS** — максимальное количество биллбордов с именем лидера
@@ -36,3 +38,53 @@
 * **BillboardInfo[MAX_BILLBOARDS][b_info]** — информация о билборде
 * **BILLBOARDS_NUMS_LEADER** — количество билбордов с лидером
 * **BILLBOARDS_NUMS_LOGO** — количество билбордов с логотипом
+
+Функции
+---
+> ```Загрузка плакатов```
+> ```pawn
+> CreatBillboards();
+> ```
+
+> ```Загрузка логотипов```
+> ```pawn
+> CreatBillboardsLogo;
+> ```
+
+> ```Вектора```
+> ```pawn
+> BillboardVector(&Float:x, &Float:y, Float:angle);
+> ```
+> * **Float:x** — позиция x
+> * **Float:y** — позиция y
+> * **Float:angle** — угол
+
+> ```Обновление билбордов```
+> ```pawn
+> UpdateBillboard(playerid, kills);
+> ```
+> * **playerid** — ID игрока
+> * **kills** — количество убийств
+
+> ```Создать плакат с лидером```
+> ```pawn
+> CreateLeaderboard(billboardid, modelid, Float:x, Float:y, Float:z, Float:x_2, Float:y_2, Float:a);
+> ```
+> * **billboardid** — ID билборда
+> * **modelid** — ID объекта
+> * **Float:x** — позиция x
+> * **Float:y** — позиция y
+> * **Float:z** — позиция z
+> * **Float:x_2** — резервная позиция x
+> * **Float:y_2** — резервная позиция y
+> * **Float:a** — угол
+
+> ```Создать плакат с логотипом```
+> ```pawn
+> CreateLogoboard(Float:x, Float:y, Float:z, Float:a, Float:a_3)
+> ```
+> * **Float:x** — позиция x
+> * **Float:y** — позиция y
+> * **Float:z** — позиция z
+> * **Float:a** — угол
+> * **Float:a_3** — резервный угол
