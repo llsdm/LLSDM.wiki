@@ -10,11 +10,11 @@
 
 Константы enum
 ---
-Float:spawn_pos_x** — начальная позиция x
-Float:spawn_pos_y** — начальная позиция y
-Float:spawn_f_pos_x** — конечная позиция x
-Float:spawn_f_pos_y** — конечная позиция y
-Float:spawn_angle** — угол
+* **Float:spawn_pos_x** — начальная позиция x
+* **Float:spawn_pos_y** — начальная позиция y
+* **Float:spawn_f_pos_x** — конечная позиция x
+* **Float:spawn_f_pos_y** — конечная позиция y
+* **Float:spawn_angle** — угол
 
 Переменные
 ---
