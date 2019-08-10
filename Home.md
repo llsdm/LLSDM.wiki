@@ -23,7 +23,11 @@ gamemode: **[LLSDM.pwn](/llsdm/LLSDM/blob/master/LLSDM.pwn)**
     + [db_upload.inc](/llsdm/LLSDM/tree/master/player/database/db_upload.inc) — загрузка данных
   + **[fixes](/llsdm/LLSDM/tree/master/player/fixes)**
     + [fix_loading_anims.inc](/llsdm/LLSDM/blob/master/player/fixes/fix_loading_anims.inc) — подгрузка анимаций
+  + [player_attach_weapon.inc](/llsdm/LLSDM/blob/master/player/player_attach_weapon.inc) — прикрепление оружия к игроку **[[?]](/llsdm/LLSDM/wiki/player_attach_weapon.inc)**
   + [player_backpack.inc](/llsdm/LLSDM/blob/master/player/player_backpack.inc) — инвентарь **[[?]](/llsdm/LLSDM/wiki/player_backpack.inc)**
+  + [player_kit.inc](/llsdm/LLSDM/blob/master/player/player_kit.inc) — система аптечек **[[?]](/llsdm/LLSDM/wiki/player_kit.inc)**
+  + [player_leader.inc](/llsdm/LLSDM/blob/master/player/player_leader.inc) — поиск лидера **[[?]](/llsdm/LLSDM/wiki/player_leader.inc)**
+  + [player_spawn.inc](/llsdm/LLSDM/blob/master/player/player_spawn.inc) — спавн игрока **[[?]](/llsdm/LLSDM/wiki/player_spawn.inc)**
 + **[uiv](/llsdm/LLSDM/tree/master/uiv)**
   + [uiv.inc](/llsdm/LLSDM/blob/master/uiv/uiv.inc) — система транспорта **[[?]](/llsdm/LLSDM/wiki/uiv.inc)**
   + [uiv_ambulance.inc](/llsdm/LLSDM/blob/master/uiv/uiv_ambulance.inc) — кареты скорой помощи и аптечки **[[?]](/llsdm/LLSDM/wiki/uiv_ambulance.inc)**
