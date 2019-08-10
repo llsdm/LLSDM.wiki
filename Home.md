@@ -23,7 +23,7 @@ gamemode: **[LLSDM.pwn](/llsdm/LLSDM/blob/master/LLSDM.pwn)**
     + [db_upload.inc](/llsdm/LLSDM/tree/master/player/database/db_upload.inc) — загрузка данных
   + **[fixes](/llsdm/LLSDM/tree/master/player/fixes)**
     + [fix_loading_anims.inc](/llsdm/LLSDM/blob/master/player/fixes/fix_loading_anims.inc) — подгрузка анимаций
-  + player_backpack.inc — инвентарь **[[?]](/llsdm/LLSDM/wiki/player_backpack.inc)**
+  + [player_backpack.inc](/llsdm/LLSDM/blob/master/player/player_backpack.inc) — инвентарь **[[?]](/llsdm/LLSDM/wiki/player_backpack.inc)**
 + **[uiv](/llsdm/LLSDM/tree/master/uiv)**
   + [uiv.inc](/llsdm/LLSDM/blob/master/uiv/uiv.inc) — система транспорта **[[?]](/llsdm/LLSDM/wiki/uiv.inc)**
   + [uiv_ambulance.inc](/llsdm/LLSDM/blob/master/uiv/uiv_ambulance.inc) — кареты скорой помощи и аптечки **[[?]](/llsdm/LLSDM/wiki/uiv_ambulance.inc)**
