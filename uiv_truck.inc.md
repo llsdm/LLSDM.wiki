@@ -1,5 +1,7 @@
 Грузовики и патроны
 
+[uiv.inc](/llsdm/LLSDM/blob/master/uiv.inc) — система транспорта **[[?]](/llsdm/LLSDM/wiki/uiv.inc)**
+
 Константы enum
 ---
 * **UIV_TRUCK_DIALOG_AMMO_ID** — диалог с выбором патронов
