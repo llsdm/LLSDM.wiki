@@ -22,3 +22,18 @@
 * **pBag** — есть ли у игрока сумка
 * **pBackpackLvl** — уровень рюкзака
 * **pBackpackSize** — размер рюкзака
+
+Константы server_info
+* **sOnline** — количество игроков на сервере
+
+Переменные
+---
+* **pInfo[MAX_PLAYERS][player_info]** — информация об игроке
+* **sInfo[server_info]** — информация о сервере
+* **backpack_index[MAX_PLAYERS][MAX_BACKPACK_SLOTS]** — ID слотов
+* **backpack_number[MAX_PLAYERS][MAX_BACKPACK_SLOTS]** — количество предметов в слоте
+
+Директивы
+---
+* **PlayerConnect** — увеличивает число онлайна
+* **PlayerDisconnect** — уменьшает
