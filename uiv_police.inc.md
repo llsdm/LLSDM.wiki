@@ -1,5 +1,7 @@
 Полицейский транспорт, оружие и рюкзаки
 
+[uiv.inc](/llsdm/LLSDM/blob/master/uiv.inc) — система транспорта **[[?]](/llsdm/LLSDM/wiki/uiv.inc)**
+
 Константы
 ---
 * **WEAPON_POLICE_AUTO_SAVE** — автосохранение
