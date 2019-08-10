@@ -28,7 +28,7 @@ gamemode: **[LLSDM.pwn](/llsdm/LLSDM/blob/master/LLSDM.pwn)**
   + [uiv.inc](/llsdm/LLSDM/blob/master/uiv.inc) — система транспорта **[[?]](/llsdm/LLSDM/wiki/uiv.inc)**
   + [uiv_ambulance.inc](/llsdm/LLSDM/blob/master/uiv_ambulance.inc) — кареты скорой помощи и аптечки **[[?]](/llsdm/LLSDM/wiki/uiv_ambulance.inc)**
   + [uiv_collector.inc](/llsdm/LLSDM/blob/master/uiv_collector.inc) — инкассаторские фургоны и сумки с деньгами **[[?]](/llsdm/LLSDM/wiki/uiv_collector.inc)**
-  + [uiv_police.inc](/llsdm/LLSDM/blob/master/uiv_police.inc) — полицейские машины и оружие
+  + [uiv_police.inc](/llsdm/LLSDM/blob/master/uiv_police.inc) — полицейские машины и оружие **[[?]](/llsdm/LLSDM/wiki/uiv_police.inc)**
   + [uiv_truck.inc](/llsdm/LLSDM/blob/master/uiv_truck.inc) — грузовики и патроны **[[?]](/llsdm/LLSDM/wiki/uiv_truck.inc)**
   + [uiv_upload.inc](/llsdm/LLSDM/blob/master/uiv_upload.inc) — загрузка транспорта
   + [uiv_editor.inc](/llsdm/LLSDM/blob/master/uiv_editor.inc) — редактор транспорта **[[?]](/llsdm/LLSDM/wiki/uiv_editor.inc)**
