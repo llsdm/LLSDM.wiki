@@ -18,7 +18,26 @@
 
 Переменные
 ---
-SpawnInfo[MAX_PLAYERS][spawn_info]** — информация о начальной и конечной точке
-bool:spawn_player[MAX_PLAYERS char]** — этап спавна
-spawn_objects[MAX_PLAYERS][MAX_AIR_OBJECTS]** — объекты игрока
-spawn_area[MAX_PLAYERS]** — зона автоспавна
+* **SpawnInfo[MAX_PLAYERS][spawn_info]** — информация о начальной и конечной точке
+* **bool:spawn_player[MAX_PLAYERS char]** — этап спавна
+* **spawn_objects[MAX_PLAYERS][MAX_AIR_OBJECTS]** — объекты игрока
+* **spawn_area[MAX_PLAYERS]** — зона автоспавна
+
+Функции
+---
+> ```Создать начальную и финальную точку полета```
+> ```pawn
+> CreateSpawnInfo(playerid);
+> ```
+> * **playerid** — ID игрока
+
+> ```Сгенерировать начальную и финальную точку полета```
+> ```pawn
+> GetDirectionOfAircraft(&Float:angle, &Float:x, &Float:y, &Float:fpoint_x, &Float:fpoint_y, Float:fault = 0.0);
+> ```
+> * **&Float:angle** — угол
+> * **&Float:x** — начальная позиция x
+> * **&Float:y** — начальная позиция y
+> * **&Float:fpoint_x** — конечная позиция x
+> * **&Float:fpoint_y** — конечная позиция y
+
