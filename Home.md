@@ -39,4 +39,6 @@ gamemode: **[LLSDM.pwn](/llsdm/LLSDM/blob/master/LLSDM.pwn)**
 - [color.inc](/llsdm/LLSDM/blob/master/colors.inc) — цвета
 - [database.inc](/llsdm/LLSDM/blob/master/database.inc) — подключение к базе данных
 - [functions.inc](/llsdm/LLSDM/blob/master/functions.inc) — глобальные функции **[[?]](/llsdm/LLSDM/wiki/functions.inc)**
+- [info.inc](/llsdm/LLSDM/blob/master/info.inc) — данные игрока и сервера **[[?]](/llsdm/LLSDM/wiki/info.inc)**
+- [library.inc](/llsdm/LLSDM/blob/master/library.inc) — библиотека
 - [settings.inc](/llsdm/LLSDM/blob/master/settings.inc) — основные константы **[[?]](/llsdm/LLSDM/wiki/settings.inc)**
