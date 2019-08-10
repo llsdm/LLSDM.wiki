@@ -18,3 +18,21 @@
 * **BILLBOARD_GROUP_3** — ID плаката *group = 3*
 * **BILLBOARDS_LEADER** — максимальное количество объектов плаката лидеров
 * **BILLBOARDS_LOGO** — максимальное количество объектов плаката с логотипом
+
+Константы enun
+---
+* **bIndex** — индекс
+* **bObject** — ID объекта (*пока не используется*)
+* **bCity** — город
+* **bGroup** — группа
+* **bBagBord** — баг
+* **bMainLeader** — билборд с лидером
+* **bLeader[BILLBOARDS_LEADER]** — плакат с лидером
+* **bMainLogo** — билборд с логотипом
+* **bLogo[BILLBOARDS_LOGO]** — плакат с логотипом
+
+Переменные
+---
+* **BillboardInfo[MAX_BILLBOARDS][b_info]** — информация о билборде
+* **BILLBOARDS_NUMS_LEADER** — количество билбордов с лидером
+* **BILLBOARDS_NUMS_LOGO** — количество билбордов с логотипом
