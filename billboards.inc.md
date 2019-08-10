@@ -16,3 +16,5 @@
 * **BILLBOARD_GROUP_1** — ID плаката *group = 1*
 * **BILLBOARD_GROUP_2** — ID плаката *group = 2*
 * **BILLBOARD_GROUP_3** — ID плаката *group = 3*
+* **BILLBOARDS_LEADER** — максимальное количество объектов плаката лидеров
+* **BILLBOARDS_LOGO** — максимальное количество объектов плаката с логотипом
