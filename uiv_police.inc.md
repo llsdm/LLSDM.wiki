@@ -21,3 +21,51 @@
 * **weapon_second[MAX_PLAYERS char]** — ID запасного оружия
 * **bool:weapon_pick[MAX_PLAYERS char]** — добавлять или заменять оружие
 * **bool:weapon_backpack[MAX_PLAYERS char]** — проверка на рюкзак
+
+Функции
+---
+> ```Действие при нажатии [F] в патрульной машине или джипе```
+> ```pawn
+> GiveWeapon(playerid, weaponid, vehicleid = 0, listitem = 0);
+> ```
+> * **playerid** — ID игрока
+> * **weaponid** — ID оружия
+> * **vehicleid** — ID транспорта
+> * **listitem** — ID пункта в диалоге
+
+> ```Действие при нажатии [F] в полицейском фургоне```
+> ```pawn
+> GiveWeapons(playerid, vehicleid);
+> ```
+> * **playerid** — ID игрока
+> * **vehicleid** — ID транспорта
+
+> ```Выдать игроку оружие```
+> ```pawn
+> TakeWeapon(playerid, listitem, bool:second = false);
+> ```
+> * **playerid** — ID игрока
+> * **listitem** — ID пункта в диалоге
+> * **bool:second** — возвращать запасное оружие в транспорт или нет
+
+> ```Заменить оружие в патрульной или джипе```
+> ```pawn
+> UpdateWeaponInPatrolVehicle(playerid, vehicleid);
+> ```
+> * **playerid** — ID игрока
+> * **vehicleid** — ID транспорта
+
+> ```Заменить оружие в фургоне```
+> ```pawn
+> UpdateWeaponInVanVehicle(vehicleid, listitem, weaponid);
+> ```
+> * **playerid** — ID игрока
+> * **listitem** — ID пункта в диалоге
+> * **vehicleid** — ID транспорта
+
+> ```Взять оружие из транспорта```
+> ```pawn
+> TakeWeaponFromVanVehicle(vehicleid, listitem = -1);
+> ```
+> * **vehicleid** — ID транспорта
+> * **listitem** — ID пункта в диалоге
