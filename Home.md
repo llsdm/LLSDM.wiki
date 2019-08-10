@@ -1,4 +1,5 @@
 gamemode: **[LLSDM.pwn](/llsdm/LLSDM/blob/master/LLSDM.pwn)**
+database: **[llsdm.sql](/llsdm/LLSDM/blob/master/llsdm.sql)**
 
 + **[admin](/llsdm/LLSDM/tree/master/admin)**
   + **[CMD](/llsdm/LLSDM/tree/master/admin/CMD)**
