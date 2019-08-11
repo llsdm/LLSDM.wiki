@@ -1,12 +1,12 @@
 Система спецтранспорта
 
-+ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv.inc](/llsdm/LLSDM/blob/master/uiv/uiv.inc) — система транспорта
-+ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_ambulance.inc](/llsdm/LLSDM/blob/master/uiv/uiv_ambulance.inc) — кареты скорой помощи и аптечки **[[?]](/llsdm/LLSDM/wiki/uiv_ambulance.inc)**
-+ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_collector.inc](/llsdm/LLSDM/blob/master/uiv/uiv_collector.inc) — инкассаторские фургоны и сумки с деньгами **[[?]](/llsdm/LLSDM/wiki/uiv_collector.inc)**
-+ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_police.inc](/llsdm/LLSDM/blob/master/uiv/uiv_police.inc) — полицейские машины и оружие **[[?]](/llsdm/LLSDM/wiki/uiv_police.inc)**
-+ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_truck.inc](/llsdm/LLSDM/blob/master/uiv/uiv_truck.inc) — грузовики и патроны **[[?]](/llsdm/LLSDM/wiki/uiv_truck.inc)**
-+ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_upload.inc](/llsdm/LLSDM/blob/master/uiv/uiv_upload.inc) — загрузка транспорта
-+ ../**[uiv](/llsdm/LLSDM/tree/master/uiv)**/[uiv_editor.inc](/llsdm/LLSDM/blob/master/uiv/uiv_editor.inc) — редактор транспорта **[[?]](/llsdm/LLSDM/wiki/uiv_editor.inc)**
++ ../**[uivehicles](/llsdm/LLSDM/tree/master/uivehicles)**/[uiv.inc](/llsdm/LLSDM/blob/master/uivehicles/uiv.inc) — система транспорта
++ ../**[uivehicles](/llsdm/LLSDM/tree/master/uivehicles)**/[uiv_ambulance.inc](/llsdm/LLSDM/blob/master/uivehicles/uiv_ambulance.inc) — кареты скорой помощи и аптечки **[[?]](/llsdm/LLSDM/wiki/uiv_ambulance.inc)**
++ ../**[uivehicles](/llsdm/LLSDM/tree/master/uivehicles)**/[uiv_collector.inc](/llsdm/LLSDM/blob/master/uivehicles/uiv_collector.inc) — инкассаторские фургоны и сумки с деньгами **[[?]](/llsdm/LLSDM/wiki/uiv_collector.inc)**
++ ../**[uivehicles](/llsdm/LLSDM/tree/master/uivehicles)**/[uiv_police.inc](/llsdm/LLSDM/blob/master/uivehicles/uiv_police.inc) — полицейские машины и оружие **[[?]](/llsdm/LLSDM/wiki/uiv_police.inc)**
++ ../**[uivehicles](/llsdm/LLSDM/tree/master/uivehicles)**/[uiv_truck.inc](/llsdm/LLSDM/blob/master/uivehicles/uiv_truck.inc) — грузовики и патроны **[[?]](/llsdm/LLSDM/wiki/uiv_truck.inc)**
++ ../**[uivehicles](/llsdm/LLSDM/tree/master/uivehicles)**/[uiv_upload.inc](/llsdm/LLSDM/blob/master/uivehicles/uiv_upload.inc) — загрузка транспорта
++ ../**[uivehicles](/llsdm/LLSDM/tree/master/uivehicles)**/[uiv_editor.inc](/llsdm/LLSDM/blob/master/uivehicles/uiv_editor.inc) — редактор транспорта **[[?]](/llsdm/LLSDM/wiki/uiv_editor.inc)**
 
 
 Константы
