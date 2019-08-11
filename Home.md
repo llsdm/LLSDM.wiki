@@ -30,14 +30,14 @@
   + [player_kit.inc](/llsdm/LLSDM/blob/master/player/player_kit.inc) — система аптечек **[[?]](/llsdm/LLSDM/wiki/player_kit.inc)**
   + [player_leader.inc](/llsdm/LLSDM/blob/master/player/player_leader.inc) — поиск лидера **[[?]](/llsdm/LLSDM/wiki/player_leader.inc)**
   + [player_spawn.inc](/llsdm/LLSDM/blob/master/player/player_spawn.inc) — спавн игрока **[[?]](/llsdm/LLSDM/wiki/player_spawn.inc)**
-+ **[uiv](/llsdm/LLSDM/tree/master/uiv)**
-  + [uiv.inc](/llsdm/LLSDM/blob/master/uiv/uiv.inc) — система транспорта **[[?]](/llsdm/LLSDM/wiki/uiv.inc)**
-  + [uiv_ambulance.inc](/llsdm/LLSDM/blob/master/uiv/uiv_ambulance.inc) — кареты скорой помощи и аптечки **[[?]](/llsdm/LLSDM/wiki/uiv_ambulance.inc)**
-  + [uiv_collector.inc](/llsdm/LLSDM/blob/master/uiv/uiv_collector.inc) — инкассаторские фургоны и сумки с деньгами **[[?]](/llsdm/LLSDM/wiki/uiv_collector.inc)**
-  + [uiv_police.inc](/llsdm/LLSDM/blob/master/uiv/uiv_police.inc) — полицейские машины и оружие **[[?]](/llsdm/LLSDM/wiki/uiv_police.inc)**
-  + [uiv_truck.inc](/llsdm/LLSDM/blob/master/uiv/uiv_truck.inc) — грузовики и патроны **[[?]](/llsdm/LLSDM/wiki/uiv_truck.inc)**
-  + [uiv_upload.inc](/llsdm/LLSDM/blob/master/uiv/uiv_upload.inc) — загрузка транспорта
-  + [uiv_editor.inc](/llsdm/LLSDM/blob/master/uiv/uiv_editor.inc) — редактор транспорта **[[?]](/llsdm/LLSDM/wiki/uiv_editor.inc)**
++ **[uiv](/llsdm/LLSDM/tree/master/uivehicles)**
+  + [uiv.inc](/llsdm/LLSDM/blob/master/uivehicles/uiv.inc) — система транспорта **[[?]](/llsdm/LLSDM/wiki/uiv.inc)**
+  + [uiv_ambulance.inc](/llsdm/LLSDM/blob/master/uivehicles/uiv_ambulance.inc) — кареты скорой помощи и аптечки **[[?]](/llsdm/LLSDM/wiki/uiv_ambulance.inc)**
+  + [uiv_collector.inc](/llsdm/LLSDM/blob/master/uivehicles/uiv_collector.inc) — инкассаторские фургоны и сумки с деньгами **[[?]](/llsdm/LLSDM/wiki/uiv_collector.inc)**
+  + [uiv_police.inc](/llsdm/LLSDM/blob/master/uivehicles/uiv_police.inc) — полицейские машины и оружие **[[?]](/llsdm/LLSDM/wiki/uiv_police.inc)**
+  + [uiv_truck.inc](/llsdm/LLSDM/blob/master/uivehicles/uiv_truck.inc) — грузовики и патроны **[[?]](/llsdm/LLSDM/wiki/uiv_truck.inc)**
+  + [uiv_upload.inc](/llsdm/LLSDM/blob/master/uivehicles/uiv_upload.inc) — загрузка транспорта
+  + [uiv_editor.inc](/llsdm/LLSDM/blob/master/uivehicles/uiv_editor.inc) — редактор транспорта **[[?]](/llsdm/LLSDM/wiki/uiv_editor.inc)**
 - [color.inc](/llsdm/LLSDM/blob/master/colors.inc) — цвета
 - [database.inc](/llsdm/LLSDM/blob/master/database.inc) — подключение к базе данных
 - [functions.inc](/llsdm/LLSDM/blob/master/functions.inc) — глобальные функции **[[?]](/llsdm/LLSDM/wiki/functions.inc)**
