@@ -8,7 +8,7 @@
 * **Float:AIR_FLIGHT** — высота полета
 * **Float:AIR_SPEED** — скорость полета
 
-Константы enum
+Константы spawn_info
 ---
 * **Float:spawn_pos_x** — начальная позиция x
 * **Float:spawn_pos_y** — начальная позиция y
