@@ -8,7 +8,7 @@
     + [cmd_go.inc](/llsdm/LLSDM/blob/master/admin/CMD/cmd_go.inc) — телепорт к игроку или игрока к себе
     + [cmd_restart.inc](/llsdm/LLSDM/blob/master/admin/CMD/cmd_restart.inc) — рестарт сервера (используется gmx)
     + [cmd_say.inc](/llsdm/LLSDM/blob/master/admin/CMD/cmd_say.inc) — оповещания
-  + [click_map.inc](/llsdm/LLSDM/blob/master/admin/click_map.inc) — телепорт по метке на карте
+  + [admin_click_map.inc](/llsdm/LLSDM/blob/master/admin/admin_click_map.inc) — телепорт по метке на карте
 + **[global](/llsdm/LLSDM/tree/master/global)**
   + **[maps](/llsdm/LLSDM/tree/master/global/maps)**
     + [remove_billboards.inc](/llsdm/LLSDM/blob/master/global/maps/remove_billboards.inc) — удаление билбордов и плакатов
