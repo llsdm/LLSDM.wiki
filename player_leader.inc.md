@@ -14,3 +14,10 @@
 > ```pawn
 > GetKillLeader();
 > ```
+
+> ```Выдать игроку опыт и деньги за убийство```
+> ```pawn
+> GivePlayerExperience(playerid, kill_bonus = 1);
+> ```
+> * **playerid** — ID игрока
+> * **kill_bonus** — бонус за убийство лидера
