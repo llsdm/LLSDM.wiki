@@ -74,3 +74,16 @@
 > OpenBackpack(playerid);
 > ```
 > * **playerid** — ID игрока
+
+> ```Выдать игроку аптечки```
+> ```pawn
+> GivePlayerKits(playerid, num);
+> ```
+> * **playerid** — ID игрока
+> * **num** — количество
+
+> ```Узнать количество аптечек у игрока```
+> ```pawn
+> GetPlayerKits(playerid);
+> ```
+> * **playerid** — ID игрока
