@@ -23,8 +23,10 @@
     + [db_save.inc](/llsdm/LLSDM/tree/master/player/database/db_save.inc) — сохранение данных
     + [db_skin.inc](/llsdm/LLSDM/tree/master/player/database/db_skin.inc) — выбор скина
     + [db_upload.inc](/llsdm/LLSDM/tree/master/player/database/db_upload.inc) — загрузка данных
-  + **[fixes](/llsdm/LLSDM/tree/master/player/fixes)**
-    + [fix_loading_anims.inc](/llsdm/LLSDM/blob/master/player/fixes/fix_loading_anims.inc) — подгрузка анимаций
+  + **[textdraws](/llsdm/LLSDM/tree/master/player/textdraws)**
+    + [td_gamemode_version.inc](/llsdm/LLSDM/blob/master/player/textdraws/td_gamemode_version.inc) — версия мода
+    + [td_hud.inc](/llsdm/LLSDM/blob/master/player/textdraws/td_hud.inc) — худ игрока
+  + [player_afk_checker.inc](/llsdm/LLSDM/blob/master/player/player_afk_checker.inc) — проверка игрока на AFK
   + [player_attach_weapon.inc](/llsdm/LLSDM/blob/master/player/player_attach_weapon.inc) — прикрепление оружия к игроку
   + [player_backpack.inc](/llsdm/LLSDM/blob/master/player/player_backpack.inc) — инвентарь **[[?]](/llsdm/LLSDM/wiki/player_backpack.inc)**
   + [player_kit.inc](/llsdm/LLSDM/blob/master/player/player_kit.inc) — система аптечек **[[?]](/llsdm/LLSDM/wiki/player_kit.inc)**
