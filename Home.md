@@ -23,6 +23,8 @@
     + [db_save.inc](/llsdm/LLSDM/tree/master/player/database/db_save.inc) — сохранение данных
     + [db_skin.inc](/llsdm/LLSDM/tree/master/player/database/db_skin.inc) — выбор скина
     + [db_upload.inc](/llsdm/LLSDM/tree/master/player/database/db_upload.inc) — загрузка данных
+  + **[fixes](/llsdm/LLSDM/tree/master/player/fixes)**
+    + [fix_loading_anims.inc](/llsdm/LLSDM/blob/master/player/fixes/fix_loading_anims.inc) — подгрузка анимаций
   + **[textdraws](/llsdm/LLSDM/tree/master/player/textdraws)**
     + [td_gamemode_version.inc](/llsdm/LLSDM/blob/master/player/textdraws/td_gamemode_version.inc) — версия мода
     + [td_hud.inc](/llsdm/LLSDM/blob/master/player/textdraws/td_hud.inc) — худ игрока
