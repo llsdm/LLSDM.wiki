@@ -28,6 +28,7 @@
   + **[textdraws](/llsdm/LLSDM/tree/master/player/textdraws)**
     + [td_gamemode_version.inc](/llsdm/LLSDM/blob/master/player/textdraws/td_gamemode_version.inc) — версия мода
     + [td_hud.inc](/llsdm/LLSDM/blob/master/player/textdraws/td_hud.inc) — худ игрока
+    + [td_map.inc](/llsdm/LLSDM/blob/master/player/textdraws/td_map.inc) — карта
   + [player_afk_checker.inc](/llsdm/LLSDM/blob/master/player/player_afk_checker.inc) — проверка игрока на AFK
   + [player_attach_weapon.inc](/llsdm/LLSDM/blob/master/player/player_attach_weapon.inc) — прикрепление оружия к игроку
   + [player_backpack.inc](/llsdm/LLSDM/blob/master/player/player_backpack.inc) — инвентарь **[[?]](/llsdm/LLSDM/wiki/player_backpack.inc)**
