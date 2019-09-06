@@ -57,7 +57,7 @@
 > ```
 > * **playerid** — ID игрока
 
-> ```Удалить игрока из спец. массив```
+> ```Удалить игрока из спец. массива```
 > ```pawn
 > ClearPlayerIDFromArrayCollector(playerid)(playerid);
 > ```
