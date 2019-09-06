@@ -51,14 +51,6 @@
 > CreatBillboardsLogo;
 > ```
 
-> ```Вектора```
-> ```pawn
-> BillboardVector(&Float:x, &Float:y, Float:angle);
-> ```
-> * **Float:x** — позиция x
-> * **Float:y** — позиция y
-> * **Float:angle** — угол
-
 > ```Обновление билбордов```
 > ```pawn
 > UpdateBillboard(playerid, kills);
