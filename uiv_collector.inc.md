@@ -10,11 +10,13 @@
 * **UIV_COL_TIME_SEC_IN_AFK** — количество секунд в AFK до респавна сумки
 * **UIV_C_TIME_IN_AFK** — расчет времени респавна сумки
 * **UIV_C_AUTO_SAVE** — автосохранение
+* **UIV_COL_BAG_LIMIT** — максимальное количество транспорта этого типа
 
 Переменные
 ---
 * **collector_vehicleid[MAX_PLAYERS]** — ID инкассаторского фургона
 * **collector_timer_money[MAX_PLAYERS]** — таймер игрока
+* **collector_playerid[UIV_COL_BAG_LIMIT] = {-1, ...}** — хранение ID игроков 
 * **collector_afk_checker[MAX_PLAYERS char]** — счетчик секунд в AFK (*пока не используется*)
 
 Функции
