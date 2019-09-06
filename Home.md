@@ -11,6 +11,7 @@
   + [admin_click_map.inc](/llsdm/LLSDM/blob/master/admin/admin_click_map.inc) — телепорт по метке на карте
 + **[global](/llsdm/LLSDM/tree/master/global)**
   + **[maps](/llsdm/LLSDM/tree/master/global/maps)**
+    + [lost_venturas.inc](/llsdm/LLSDM/blob/master/global/maps/lost_venturas.inc)
     + [remove_billboards.inc](/llsdm/LLSDM/blob/master/global/maps/remove_billboards.inc) — удаление билбордов и плакатов
   + [billboards.inc](/llsdm/LLSDM/blob/master/global/billboards.inc) — система билбордов **[[?]](/llsdm/LLSDM/wiki/billboards.inc)**
 + **[player](/llsdm/LLSDM/tree/master/player/)**
