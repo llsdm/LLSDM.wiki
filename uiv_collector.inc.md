@@ -50,3 +50,21 @@
 > AttachBagToPlayer(playerid);
 > ```
 > * **playerid** — ID игрока
+
+> ```Добавить игрока в спец. массив```
+> ```pawn
+> AddPlayerIDInArrayCollector(playerid);
+> ```
+> * **playerid** — ID игрока
+
+> ```Удалить игрока из спец. массив```
+> ```pawn
+> ClearPlayerIDFromArrayCollector(playerid)(playerid);
+> ```
+> * **playerid** — ID игрока
+
+> ```Узнать ID игрока по индексу массива```
+> ```pawn
+> GetPlayerIDInArrayCollector(index);
+> ```
+> * **index** — индекс массива
