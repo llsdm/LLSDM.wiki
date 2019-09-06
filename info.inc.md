@@ -30,6 +30,8 @@
 
 Переменные
 ---
+* **MAX_COLLECTOR_VEHICLES** — количество машин с сумками
+* **bool:player_authorized[MAX_PLAYERS char]** — авторизация
 * **pInfo[MAX_PLAYERS][player_info]** — информация об игроке
 * **sInfo[server_info]** — информация о сервере
 * **backpack_index[MAX_PLAYERS][MAX_BACKPACK_SLOTS]** — ID слотов
@@ -39,3 +41,9 @@
 ---
 * **PlayerConnect** — увеличивает число онлайна
 * **PlayerDisconnect** — уменьшает
+---
+> ```Проверка на авторизацию```
+> ```pawn
+> IsPlayerAuthorized(%0);
+> ```
+> * **%0** — ID игрока
