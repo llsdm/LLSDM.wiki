@@ -36,3 +36,11 @@
 > * **playerid** — ID игрока
 > * **const reminder[]** — текст предупреждения
 > * **dialogid** — ID диалога
+
+> ```Вектора```
+> ```pawn
+> GetVector(&Float:x, &Float:y, Float:angle);
+> ```
+> * **Float:x** — позиция x
+> * **Float:y** — позиция y
+> * **Float:angle** — угол
