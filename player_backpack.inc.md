@@ -87,3 +87,17 @@
 > GetPlayerKits(playerid);
 > ```
 > * **playerid** — ID игрока
+
+> ```Выдать игроку карточки опыта оружия```
+> ```pawn
+> GiveWeaponExpCards(playerid, num);
+> ```
+> * **playerid** — ID игрока
+> * **num** — количество
+
+> ```Выдать игроку карточки опыта оружия PRO```
+> ```pawn
+> GiveWeaponExpCardsPro(playerid, num);
+> ```
+> * **playerid** — ID игрока
+> * **num** — количество
