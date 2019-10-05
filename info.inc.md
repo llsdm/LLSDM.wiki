@@ -35,8 +35,8 @@
 * **bool:player_authorized[MAX_PLAYERS char]** — авторизация
 * **pInfo[MAX_PLAYERS][player_info]** — информация об игроке
 * **sInfo[server_info]** — информация о сервере
-* **backpack_index[MAX_PLAYERS][MAX_BACKPACK_SLOTS]** — ID слотов
-* **backpack_number[MAX_PLAYERS][MAX_BACKPACK_SLOTS]** — количество предметов в слоте
+* **backpack_index[MAX_PLAYERS][LLSDM_MAX_BACKPACK_SLOTS]** — ID слотов
+* **backpack_number[MAX_PLAYERS][LLSDM_MAX_BACKPACK_SLOTS]** — количество предметов в слоте
 
 Директивы
 ---
