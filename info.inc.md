@@ -18,6 +18,7 @@
 * **pKillsLife** — убийства за жизнь
 * **pDeaths** — смерти
 * **pWeapons[MAX_WEAPONS+1]** — оружие
+* **pWeaponExp[MAX_WEAPONS+1]** — опыт оружия
 * **pSecondWeapon** — сделана ли замена оружия
 * **pAmmo[MAX_WEAPONS]** — патроны
 * **pBag** — есть ли у игрока сумка
