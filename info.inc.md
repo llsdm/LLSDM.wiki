@@ -22,7 +22,7 @@
 * **pSecondWeapon** — сделана ли замена оружия
 * **pAmmo[MAX_WEAPONS]** — патроны
 * **pBag** — есть ли у игрока сумка
-* **pBackpackLvl** — уровень рюкзака
+* **pBackpackLevel** — уровень рюкзака
 * **pBackpackSize** — размер рюкзака
 
 Константы server_info
