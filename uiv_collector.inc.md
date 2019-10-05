@@ -4,9 +4,11 @@
 
 Константы
 ---
+* **UIV_COL_GIVE_PLAYER_EXP** — опыт за ношение сумки
+* **UIV_COL_GIVE_PLAYER_MONEY** — деньги за ношение сумки
 * **UIV_C_TIME_TO_HACH** — отсчет до открытия дверей
-* **UIV_C_TIME_TO_RESPAWN_BAG** — время, через которое произойдет респавн сумки
-* **UIV_C_TIME_TO_TIMER** — с каким тиком будут начисляться деньги и опыт
+* **UIV_COL_TIMER_SPEED_RESPAWN_BAG** — время, через которое произойдет респавн сумки
+* **UIV_COL_PLAYER_TIMER_SPEED** — с каким тиком будут начисляться деньги и опыт
 * **UIV_COL_TIME_SEC_IN_AFK** — количество секунд в AFK до респавна сумки
 * **UIV_C_TIME_IN_AFK** — расчет времени респавна сумки
 * **UIV_C_AUTO_SAVE** — автосохранение
