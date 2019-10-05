@@ -2,11 +2,12 @@
 
 Константы
 ---
-* **MAX_AIR_OBJECTS** — количество объектов самолета
-* **Float:SPAWN_DISTANCE_AREA** — радиус зоны
-* **Float:AIR_DISTANCE** — дистанция полета
-* **Float:AIR_FLIGHT** — высота полета
-* **Float:AIR_SPEED** — скорость полета
+* **PLAYER_SPAWN_MAX_AIR_OBJECTS** — количество объектов самолета
+* **Float:PLAYER_SPAWN__DISTANCE_AREA** — радиус зоны
+* **Float:PLAYER_SPAWN_AIR_DISTANCE** — дистанция полета
+* **Float:PLAYER_SPAWN_AIR_FLIGHT** — высота полета
+* **Float:PLAYER_SPAWN_AIR_SPEED** — скорость полета
+* **PLAYER_SPAWN_TIMER_SPEED** — скорость таймера (*пока не используется*)
 
 Константы spawn_info
 ---
@@ -22,6 +23,7 @@
 * **bool:spawn_player[MAX_PLAYERS char]** — этап спавна
 * **spawn_objects[MAX_PLAYERS][MAX_AIR_OBJECTS]** — объекты игрока
 * **spawn_area[MAX_PLAYERS]** — зона автоспавна
+* **spawn_timer[MAX_PLAYERS]** — таймер
 
 Функции
 ---
