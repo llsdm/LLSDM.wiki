@@ -36,6 +36,7 @@
   + [player_kit.inc](/llsdm/LLSDM/blob/master/player/player_kit.inc) — система аптечек **[[?]](/llsdm/LLSDM/wiki/player_kit.inc)**
   + [player_leader.inc](/llsdm/LLSDM/blob/master/player/player_leader.inc) — поиск лидера **[[?]](/llsdm/LLSDM/wiki/player_leader.inc)**
   + [player_spawn.inc](/llsdm/LLSDM/blob/master/player/player_spawn.inc) — спавн игрока **[[?]](/llsdm/LLSDM/wiki/player_spawn.inc)**
+  + [player_weapon_exp_cards.inc](/llsdm/LLSDM/blob/master/player/pplayer_weapon_exp_cards.inc) — карты опыта оружия **[[?]](/llsdm/LLSDM/wiki/player_weapon_exp_cards.inc)**
 + **[uiv](/llsdm/LLSDM/tree/master/uivehicles)**
   + [uiv.inc](/llsdm/LLSDM/blob/master/uivehicles/uiv.inc) — система транспорта **[[?]](/llsdm/LLSDM/wiki/uiv.inc)**
   + [uiv_ambulance.inc](/llsdm/LLSDM/blob/master/uivehicles/uiv_ambulance.inc) — кареты скорой помощи и аптечки **[[?]](/llsdm/LLSDM/wiki/uiv_ambulance.inc)**
