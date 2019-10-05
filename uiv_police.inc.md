@@ -28,10 +28,11 @@
 ---
 > ```Действие при нажатии [F] в патрульной машине или джипе```
 > ```pawn
-> GiveWeapon(playerid, weaponid, vehicleid = 0, listitem = 0);
+> GiveWeapon(playerid, weaponid, exp, vehicleid = 0, listitem = 0);
 > ```
 > * **playerid** — ID игрока
 > * **weaponid** — ID оружия
+> * **exp** — опыт оружия
 > * **vehicleid** — ID транспорта
 > * **listitem** — ID пункта в диалоге
 
@@ -52,22 +53,31 @@
 
 > ```Заменить оружие в патрульной или джипе```
 > ```pawn
-> UpdateWeaponInPatrolVehicle(playerid, vehicleid);
+> UpdateWeaponInPatrolVehicle(playerid, vehicleid, exp);
 > ```
 > * **playerid** — ID игрока
 > * **vehicleid** — ID транспорта
+> * **exp** — опыт оружия
 
 > ```Заменить оружие в фургоне```
 > ```pawn
-> UpdateWeaponInVanVehicle(vehicleid, listitem, weaponid);
+> UpdateWeaponInVanVehicle(vehicleid, listitem, weaponid, exp);
 > ```
 > * **playerid** — ID игрока
 > * **listitem** — ID пункта в диалоге
 > * **vehicleid** — ID транспорта
+> * **exp** — опыт оружия
 
 > ```Взять оружие из транспорта```
 > ```pawn
 > TakeWeaponFromVanVehicle(vehicleid, listitem = -1);
+> ```
+> * **vehicleid** — ID транспорта
+> * **listitem** — ID пункта в диалоге
+
+> ```Узнать индекс оружия в массиве```
+> ```pawn
+> GetWeaponIndex(weaponid);
 > ```
 > * **vehicleid** — ID транспорта
 > * **listitem** — ID пункта в диалоге
